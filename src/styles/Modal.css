@@ -18,13 +18,30 @@
   backdrop-filter: blur(4px);
   display: flex;
   justify-content: center;
+  padding: 20px;
   align-items: center;
-  z-index: 10;
+  z-index: 21;
   animation: fadeIn 0.25s ease-out;
+}
+
+.salir {
+  position: absolute;
+  top: 4%;
+  left: 90%;
+  cursor: pointer;
+  font-size: 36px;
+  color: #94a3b8;
+  font-weight: bold;
+  transition: all 0.2s ease-in-out;
+}
+.salir:hover {
+  color: #38bdf8;
+  filter: drop-shadow(0px 0px 15px #38bff88a);
 }
 
 /* Contenedor del modal */
 .ModalImagenes {
+  position: relative;
   background: linear-gradient(135deg, #1e293b, var(--bg));
   border-radius: 18px;
   width: 600px;
@@ -47,7 +64,7 @@
 
 /* Imagen */
 .ModalImagenes2 {
-  width: 80%;
+  width: 100%;
   height: auto;
   display: block;
   margin: auto;

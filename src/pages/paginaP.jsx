@@ -123,7 +123,7 @@ function PaginaP() {
       <div className={`Portafolio-title ${visible ? "activate" : ""}`}>
         Portafolio
       </div>
-      {verModal && <Modal id={ids} />}
+      {verModal && <Modal id={ids} onClick={() => setVerModal(false)} />}
       <SideBar activeId={activeId} />
       <main className="content">
         <section id="perfil" className="section">
@@ -190,7 +190,7 @@ function PaginaP() {
             <div className="badge">React</div>
             <div className="links">
               <a className="MostrarDemo" onClick={() => AbrirModal(1)}>
-                Demo
+                Vistaso
                 <div className="MostrarINF">
                   <span>Clickear para ver imagenes del proyecto</span>
                 </div>
@@ -206,7 +206,7 @@ function PaginaP() {
             <div className="badge">Django</div>
             <div className="links">
               <a className="MostrarDemo" onClick={() => AbrirModal(2)}>
-                Demo
+                Vistaso
                 <div className="MostrarINF">
                   <span>Clickear para ver imagenes del proyecto</span>
                 </div>
